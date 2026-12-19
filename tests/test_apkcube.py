@@ -1,4 +1,13 @@
+import os
+
 from apksearch.sites.apkcube import APKCube
+
+
+def test_fetch_availability_without_api_key():
+    if os.environ.get("APKCUBE_API_KEY"):
+        return
+    apkcube = APKCube("com.roblox.client")
+    assert apkcube._fetch_availability() is None
 
 
 def test_search_apk():

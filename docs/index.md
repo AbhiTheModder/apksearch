@@ -73,6 +73,14 @@ Example:
 apksearch com.roblox.client --version 2.652.765
 ```
 
+### APKCube API
+
+[APKCube](https://apkcube.com/docs/api#availability) offers a free availability API, which is preferred over scraping the website when the `APKCUBE_API_KEY` environment variable is set:
+
+```sh
+export APKCUBE_API_KEY="<your-api-key>"
+```
+
 ### Testing
 
 The project includes tests for the `sites` classes. To run the tests, use the following command:
