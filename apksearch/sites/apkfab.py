@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 
-from apksearch.sites import curl, requests
+from apksearch.sites import USER_AGENT, curl, requests
 
 
 class APKFab:
@@ -46,7 +46,7 @@ class APKFab:
             "sec-fetch-site": "same-origin",
             "sec-fetch-user": "?1",
             "upgrade-insecure-requests": "1",
-            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "user-agent": USER_AGENT,
         }
         self.session = requests.Session()
 

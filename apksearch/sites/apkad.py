@@ -3,7 +3,7 @@ import json
 
 from bs4 import BeautifulSoup
 
-from apksearch.sites import requests
+from apksearch.sites import USER_AGENT, requests
 
 
 class APKad:
@@ -47,7 +47,7 @@ class APKad:
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "same-site",
-            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "user-agent": USER_AGENT,
         }
         self.session = requests.Session()
 
