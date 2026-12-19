@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 
-from apksearch.sites import requests, curl
+from apksearch.sites import curl, requests
 
 
 class APKFab:

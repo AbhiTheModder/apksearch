@@ -132,9 +132,7 @@ class Aptoide:
                 try:
                     data = json.loads(match.group(1))
                     versions_list = (
-                        data.get("props", {})
-                        .get("pageProps", {})
-                        .get("versions", [])
+                        data.get("props", {}).get("pageProps", {}).get("versions", [])
                     )
                     for v in versions_list:
                         ver_name = v.get("vername")

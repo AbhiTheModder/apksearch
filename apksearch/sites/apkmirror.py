@@ -87,9 +87,7 @@ class APKMirror:
                     item_link = l_match.group(1).strip()
                     v_match = re.search(r"\b(\d+\.\d+[\.\d]*)\b", item_title)
                     v_tuple = (
-                        self._parse_version_tuple(v_match.group(1))
-                        if v_match
-                        else None
+                        self._parse_version_tuple(v_match.group(1)) if v_match else None
                     )
                     res.append(
                         (

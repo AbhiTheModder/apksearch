@@ -1,4 +1,5 @@
 import os
+
 import pytest
 
 from apksearch.sites.aptoide import Aptoide
